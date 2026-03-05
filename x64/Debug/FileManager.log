@@ -1,0 +1,27 @@
+﻿  formAbout.cpp
+  formMain.cpp
+E:\Other\try curs\FileManager\FileManager\Manager.h(118,20): warning C4244: 'initializing': conversion from '__int64' to 'double', possible loss of data
+  (compiling source file 'formMain.cpp')
+  
+E:\Other\try curs\FileManager\FileManager\formMain.h(1283,56): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'formMain.cpp')
+  
+E:\Other\try curs\FileManager\FileManager\formMain.h(1284,56): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'formMain.cpp')
+  
+E:\Other\try curs\FileManager\FileManager\formMain.h(1285,56): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'formMain.cpp')
+  
+E:\Other\try curs\FileManager\FileManager\formMain.h(1286,56): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'formMain.cpp')
+  
+  Manager.cpp
+E:\Other\try curs\FileManager\FileManager\Manager.h(118,20): warning C4244: 'initializing': conversion from '__int64' to 'double', possible loss of data
+  (compiling source file 'Manager.cpp')
+  
+  .NETFramework,Version=v4.8.AssemblyAttributes.cpp
+  Generating Code...
+E:\Other\try curs\FileManager\FileManager\Manager.h(156): warning C4715: 'FileManager::Manager::ListOfDrives': not all control paths return a value
+E:\Other\try curs\FileManager\FileManager\Manager.h(156): warning C4715: 'FileManager::Manager::ListOfDrives': not all control paths return a value
+  formAbout.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  FileManager.vcxproj -> E:\Other\try curs\FileManager\FileManager\x64\Debug\FileManager.exe

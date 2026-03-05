@@ -1,0 +1,2 @@
+E:\Other\try curs\FileManager\FileManager\x64\Debug\FileManager.vcxproj.AssemblyReference.cache
+E:\Other\try curs\FileManager\FileManager\x64\Debug\FileManager.exe
