@@ -74,7 +74,7 @@ Windows Forms main window. Subscribes to `Manager` events and marshals all UI up
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/file-manager.git
+   git clone https://github.com/andergrinin/FileManager.git
    ```
 2. Open the `.sln` solution file in Visual Studio.
 3. Set the build configuration to `Debug` or `Release` (x86 or x64).
